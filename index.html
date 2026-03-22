@@ -1,0 +1,116 @@
+<!-- This html script will be my website 1 project for CSE 204. I plan to create a website about a garden
+ and reason why gardening is so awesome in this world! Enjoy!!-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gardening for Noobs</title>
+  <link rel="stylesheet" href="styles.css"> <!--use css-->
+</head>
+<body id="top">
+  <header>
+    <h1>Gardening for Noobs</h1>
+    <p>A beginners guide to gardening in this lovely world.</p>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#basics">Basics</a></li>
+        <li><a href="#plants">Plants</a></li>
+        <li><a href="#form">Form</a></li>
+        <li><a href="https://extension.missouri.edu/" target="_blank" rel="noopener noreferrer">Missouri Extension</a></li>
+        <li><a href="https://www.google.com/search?q=rick+roll&oq=rick+roll&gs_lcrp=EgZjaHJvbWUyDAgAEEUYORixAxiABDIKCAEQABixAxiABDIHCAIQABiABDIHCAMQABiABDIKCAQQLhixAxiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDUxMThqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:38b14088,vid:dQw4w9WgXcQ,st:0" target="_blank" rel="noopener noreferrer">Not a Rick Roll</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="basics">
+      <h2>The benefits of having a nice lil garden</h2>
+      <div class="two-column">
+        <div>
+          <p>Gardening is a really good hobby for people because 1. It gets you outside. and 2. It teaches you patience. All you would even need to start is just a few pots.</p>
+          <p>So say we have this, and lets keep it simple. All we need is a container, decent soil, water, and sunlight.</p>
+          <p>It also saves some money over time, especially for herbs like basil or mint. You can also use these to make your food taste better. I don't do this but you can!</p>
+        </div>
+        <figure>
+          <img src="littleboy.png" alt="This could be you watering your first plant!">
+          <figcaption>This could be you watering your first plant!</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="plants">
+      <h2>Good plants for beginners:</h2>
+      <h3>Easy plant options:</h3>
+      <ul>
+        <li>Basil</li>
+        <li>Mint</li>
+        <li>Lettuce</li>
+        <li>Cherry tomatoes (my favorite)</li>
+      </ul>
+
+      <h3>Comparisons</h3>
+      <table>
+        <caption>Common beginner plants</caption>
+        <thead>
+          <tr>
+            <th>Plant</th>
+            <th>Sun Needed</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Basil</td>
+            <td>6+ hours</td>
+            <td>Grows well in warm weather</td>
+          </tr>
+          <tr>
+            <td>Lettuce</td>
+            <td>4-6 hours</td>
+            <td>Does better in cooler weather</td>
+          </tr>
+          <tr>
+            <td>Mint</td>
+            <td>Partial to full sun</td>
+            <td>Spreads quickly</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <button id="tipButton">Show gardening tip if bad:</button>
+      <p id="tipText" class="hidden">Tip: Try starting with just 1 plant for your first go!</p>
+    </section>
+
+    <section id="form">
+      <h2>Mini garden form</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="plant">Which plant would you grow first?</label>
+        <select id="plant" name="plant">
+          <option>Basil</option>
+          <option>Mint</option>
+          <option>Lettuce</option>
+          <option>Tomatoes</option>
+        </select>
+
+        <label for="notes">Why did you pick it?</label>
+        <textarea id="notes" name="notes" rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p> This is my Website #1 I hope you like it!</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
